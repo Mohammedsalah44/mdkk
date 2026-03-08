@@ -1,0 +1,210 @@
+{
+  "exam": {
+    "title": "Health Assessment (Theory)",
+    "subtitle": "Final Exam — Spring 2025",
+    "password": "2005",
+    "video_file": null
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "sequential_number": 1,
+      "question_type": "mcq",
+      "topic": "Vital Signs",
+      "lecture_name": "Lecture 3",
+      "page_number": 10,
+      "question_text": "What is the normal resting heart rate range for a healthy adult?",
+      "highlight_terms": ["normal resting heart rate", "healthy adult"],
+      "options": {
+        "A": "40–59 beats per minute",
+        "B": "60–100 beats per minute",
+        "C": "101–120 beats per minute",
+        "D": "121–150 beats per minute"
+      },
+      "correct_answer": "B",
+      "expected_points": [],
+      "explanation_egyptian": "المعدل الطبيعي لضربات القلب للبالغ في الراحة هو من 60 لـ 100 نبضة في الدقيقة. أقل من 60 بيتسمى Bradycardia وأكتر من 100 بيتسمى Tachycardia.",
+      "image": false
+    },
+    {
+      "id": "q2",
+      "sequential_number": 2,
+      "question_type": "mcq",
+      "topic": "Blood Pressure",
+      "lecture_name": "Lecture 3",
+      "page_number": 15,
+      "question_text": "Which blood pressure reading is classified as Stage 1 Hypertension?",
+      "highlight_terms": ["Stage 1 Hypertension", "blood pressure"],
+      "options": {
+        "A": "90/60 mmHg",
+        "B": "115/75 mmHg",
+        "C": "135/85 mmHg",
+        "D": "160/100 mmHg"
+      },
+      "correct_answer": "C",
+      "expected_points": [],
+      "explanation_egyptian": "Stage 1 Hypertension بيبقا من 130-139 / 80-89 mmHg. الـ 135/85 ده بيقع في المرحلة الأولى. الـ 160/100 دي Stage 2.",
+      "image": false
+    },
+    {
+      "id": "q3",
+      "sequential_number": 3,
+      "question_type": "mcq",
+      "topic": "Respiratory Assessment",
+      "lecture_name": "Lecture 4",
+      "page_number": 8,
+      "question_text": "A nurse hears high-pitched continuous musical sounds during lung auscultation. Which breath sound is this?",
+      "highlight_terms": ["high-pitched", "continuous musical sounds"],
+      "options": {
+        "A": "Crackles",
+        "B": "Wheezes",
+        "C": "Rhonchi",
+        "D": "Pleural friction rub"
+      },
+      "correct_answer": "B",
+      "expected_points": [],
+      "explanation_egyptian": "الـ Wheezes أصوات موسيقية عالية ومستمرة بتحصل من تضيق المجاري الهوائية. الـ Crackles أصوات طقطقة متقطعة. الـ Rhonchi أصوات منخفضة زي الشخير.",
+      "image": false
+    },
+    {
+      "id": "q4",
+      "sequential_number": 4,
+      "question_type": "mcq",
+      "topic": "Pain Assessment",
+      "lecture_name": "Lecture 5",
+      "page_number": 22,
+      "question_text": "In the PQRST pain assessment method, what does 'Q' stand for?",
+      "highlight_terms": ["PQRST", "pain assessment"],
+      "options": {
+        "A": "Quality of pain",
+        "B": "Quantity of pain episodes",
+        "C": "Quick onset",
+        "D": "Questions the patient asks"
+      },
+      "correct_answer": "A",
+      "expected_points": [],
+      "explanation_egyptian": "في PQRST: P = Provocation، Q = Quality (طبيعة الألم — حارق؟ ضاغط؟ طاعن؟)، R = Region، S = Severity، T = Timing.",
+      "image": false
+    },
+    {
+      "id": "q5",
+      "sequential_number": 5,
+      "question_type": "mcq",
+      "topic": "Neurological Assessment",
+      "lecture_name": "Lecture 6",
+      "page_number": 31,
+      "question_text": "Which of the following is NOT assessed by the Glasgow Coma Scale (GCS)?",
+      "highlight_terms": ["Glasgow Coma Scale", "GCS"],
+      "options": {
+        "A": "Eye opening",
+        "B": "Verbal response",
+        "C": "Pupil reaction",
+        "D": "Motor response"
+      },
+      "correct_answer": "C",
+      "expected_points": [],
+      "explanation_egyptian": "الـ GCS بيقيس 3 حاجات بس: Eye opening (1-4)، Verbal response (1-5)، Motor response (1-6). رد فعل الحدقة مش جزء منه.",
+      "image": false
+    },
+    {
+      "id": "q6",
+      "sequential_number": 6,
+      "question_type": "mcq",
+      "topic": "Physical Examination",
+      "lecture_name": "Lecture 2",
+      "page_number": 5,
+      "question_text": "During abdominal assessment, which technique should be performed LAST?",
+      "highlight_terms": ["abdominal assessment", "LAST"],
+      "options": {
+        "A": "Inspection",
+        "B": "Auscultation",
+        "C": "Percussion",
+        "D": "Palpation"
+      },
+      "correct_answer": "D",
+      "expected_points": [],
+      "explanation_egyptian": "في فحص البطن الترتيب الصح: Inspection ثم Auscultation ثم Percussion ثم Palpation. الجس بيتعمل أخيراً عشان ما نحركش الأمعاء قبل التسمع.",
+      "image": false
+    },
+    {
+      "id": "q7",
+      "sequential_number": 7,
+      "question_type": "mcq",
+      "topic": "Oxygen Saturation",
+      "lecture_name": "Lecture 3",
+      "page_number": 20,
+      "question_text": "What is the minimum acceptable SpO₂ level for a healthy adult breathing room air?",
+      "highlight_terms": ["SpO₂", "minimum acceptable"],
+      "options": {
+        "A": "85%",
+        "B": "88%",
+        "C": "92%",
+        "D": "95%"
+      },
+      "correct_answer": "D",
+      "expected_points": [],
+      "explanation_egyptian": "أقل مستوى مقبول لـ SpO2 للبالغ الطبيعي هو 95%. من 95-100% طبيعي. أقل من 90% Hypoxia خطيرة.",
+      "image": false
+    },
+    {
+      "id": "q8",
+      "sequential_number": 8,
+      "question_type": "mcq",
+      "topic": "Temperature",
+      "lecture_name": "Lecture 3",
+      "page_number": 12,
+      "question_text": "A patient's oral temperature reads 38.9°C. How should the nurse classify this?",
+      "highlight_terms": ["38.9°C", "oral temperature"],
+      "options": {
+        "A": "Normal",
+        "B": "Low-grade fever",
+        "C": "Moderate fever",
+        "D": "High-grade fever"
+      },
+      "correct_answer": "C",
+      "expected_points": [],
+      "explanation_egyptian": "تصنيف الحرارة: طبيعي 36.1-37.2، Low-grade fever 37.3-38.3، Moderate fever 38.4-39.4، High-grade fever فوق 39.5. إذن 38.9 = Moderate fever.",
+      "image": false
+    },
+    {
+      "id": "q9",
+      "sequential_number": 9,
+      "question_type": "mcq",
+      "topic": "Cardiovascular Assessment",
+      "lecture_name": "Lecture 5",
+      "page_number": 25,
+      "question_text": "The 'lub' sound (S1) is produced by closure of which heart valves?",
+      "highlight_terms": ["S1", "lub", "heart valves"],
+      "options": {
+        "A": "Aortic and pulmonic valves",
+        "B": "Mitral and tricuspid valves",
+        "C": "Mitral and aortic valves",
+        "D": "Tricuspid and pulmonic valves"
+      },
+      "correct_answer": "B",
+      "expected_points": [],
+      "explanation_egyptian": "S1 اللوب بينتج من غلق الـ Mitral والـ Tricuspid في بداية الانقباض. S2 الداب بينتج من غلق الـ Aortic والـ Pulmonic في بداية الانبساط.",
+      "image": false
+    },
+    {
+      "id": "q10",
+      "sequential_number": 10,
+      "question_type": "essay",
+      "topic": "Physical Examination Techniques",
+      "lecture_name": "Lecture 2",
+      "page_number": 4,
+      "question_text": "Describe the four fundamental techniques used in physical examination and explain when each is applied.",
+      "highlight_terms": ["four fundamental techniques", "physical examination"],
+      "options": {},
+      "correct_answer": "",
+      "expected_points": [
+        "Inspection: Visual examination — used FIRST in every system assessment",
+        "Palpation: Using hands to feel texture, temperature, tenderness — light before deep",
+        "Percussion: Tapping to assess density of underlying structures — used for lung fields and liver",
+        "Auscultation: Listening with stethoscope — done BEFORE palpation in abdominal assessment"
+      ],
+      "explanation_egyptian": "الأربع تقنيات: Inspection أول حاجة دايماً، Palpation بالإيدين، Percussion بالطرق، Auscultation بالسماعة. في البطن التسمع بيجي قبل الجس والقرع.",
+      "image": false
+    }
+  ]
+}
